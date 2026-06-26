@@ -1,0 +1,154 @@
+{
+  "url": "https://schema.org/docs/documents.html",
+  "fetched_at": "2026-06-26T20:45:42",
+  "title": "Documentation - schema.org",
+  "meta_description": "Schema.org is a set of extensible schemas that enables webmasters to embed\n    structured data on their web pages for use by search engines and other applications.",
+  "h1_list": [
+    "Documentation"
+  ],
+  "h1_count": 1,
+  "jsonld_blocks": [],
+  "jsonld_count": 0,
+  "schema_types": [],
+  "semantic_html": {
+    "article": 1,
+    "main": 0,
+    "section": 4,
+    "nav": 0,
+    "header": 0,
+    "footer": 0,
+    "aside": 0,
+    "figure": 0
+  },
+  "semantic_tag_count": 5,
+  "open_graph": {},
+  "canonical": "",
+  "robots_meta": "",
+  "heading_outline": [
+    {
+      "level": "h1",
+      "text": "Documentation"
+    },
+    {
+      "level": "h2",
+      "text": "Site information"
+    },
+    {
+      "level": "h4",
+      "text": "Getting started"
+    },
+    {
+      "level": "h4",
+      "text": "Frequently asked questions"
+    },
+    {
+      "level": "h4",
+      "text": "How we work"
+    },
+    {
+      "level": "h4",
+      "text": "Releases"
+    },
+    {
+      "level": "h2",
+      "text": "Schema information"
+    },
+    {
+      "level": "h4",
+      "text": "Schemas"
+    },
+    {
+      "level": "h4",
+      "text": "The full type hierarchy"
+    },
+    {
+      "level": "h4",
+      "text": "Data model"
+    },
+    {
+      "level": "h4",
+      "text": "Style guide"
+    },
+    {
+      "level": "h4",
+      "text": "Developers"
+    },
+    {
+      "level": "h4",
+      "text": "Vocabulary definition download"
+    },
+    {
+      "level": "h4",
+      "text": "Extension mechanism"
+    },
+    {
+      "level": "h4",
+      "text": "Schema.org COVID-19 response"
+    },
+    {
+      "level": "h4",
+      "text": "Overview of dataset-related vocabulary"
+    },
+    {
+      "level": "h4",
+      "text": "Usage Statistics"
+    },
+    {
+      "level": "h4",
+      "text": "External enumerations (blog post)"
+    },
+    {
+      "level": "h2",
+      "text": "Extensions"
+    },
+    {
+      "level": "h4",
+      "text": "Health and medical types"
+    },
+    {
+      "level": "h4",
+      "text": "Hotels"
+    },
+    {
+      "level": "h4",
+      "text": "Autos"
+    },
+    {
+      "level": "h4",
+      "text": "Banks and financial institutions"
+    },
+    {
+      "level": "h2",
+      "text": "Additional Resources"
+    },
+    {
+      "level": "h4",
+      "text": "Schema.org blog"
+    },
+    {
+      "level": "h4",
+      "text": "Schema.org Community Group"
+    },
+    {
+      "level": "h4",
+      "text": "Search"
+    },
+    {
+      "level": "h4",
+      "text": "General feedback form"
+    }
+  ],
+  "heading_count": 28,
+  "image_total": 0,
+  "image_with_alt": 0,
+  "internal_link_count": 29,
+  "external_link_count": 14,
+  "geo_score": 50,
+  "geo_checks": [
+    "title 长度合理",
+    "meta description 完整",
+    "缺少 JSON-LD 结构化数据",
+    "语义化 HTML 使用充分",
+    "有且仅有一个 H1"
+  ]
+}

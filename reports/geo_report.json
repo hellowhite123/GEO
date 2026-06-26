@@ -1,0 +1,217 @@
+{
+  "url": "https://www.apple.com",
+  "fetched_at": "2026-06-26T20:45:27",
+  "title": "Apple",
+  "meta_description": "",
+  "h1_list": [
+    "Apple"
+  ],
+  "h1_count": 1,
+  "jsonld_blocks": [
+    {
+      "@context": "http://schema.org",
+      "@id": "https://www.apple.com/#organization",
+      "@type": "Organization",
+      "name": "Apple",
+      "url": "https://www.apple.com/",
+      "logo": "https://www.apple.com/ac/structured-data/images/knowledge_graph_logo.png?202604211141",
+      "subOrganization": {
+        "@type": "Organization",
+        "name": "Apple Support",
+        "url": "https://support.apple.com",
+        "@id": "https://support.apple.com/#organization"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-800-692-7753",
+          "contactType": "sales",
+          "areaServed": "US"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-800-275-2273",
+          "contactType": "technical support",
+          "areaServed": "US",
+          "availableLanguage": [
+            "EN",
+            "ES"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-800-275-2273",
+          "contactType": "customer support",
+          "areaServed": "US",
+          "availableLanguage": [
+            "EN",
+            "ES"
+          ]
+        }
+      ],
+      "sameAs": [
+        "http://www.wikidata.org/entity/Q312",
+        "https://www.youtube.com/user/Apple",
+        "https://www.linkedin.com/company/apple",
+        "https://www.facebook.com/Apple",
+        "https://www.twitter.com/Apple"
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@id": "https://www.apple.com/#website",
+      "@type": "WebSite",
+      "url": "https://www.apple.com/",
+      "name": "Apple",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.apple.com/us/search/{search_term_string}?src=mc_google",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "http://schema.org",
+      "@id": "https://www.apple.com/#webpage",
+      "@type": "WebPage",
+      "url": "https://www.apple.com/",
+      "name": "Apple"
+    }
+  ],
+  "jsonld_count": 3,
+  "schema_types": [
+    "Organization",
+    "WebSite",
+    "WebPage"
+  ],
+  "semantic_html": {
+    "article": 0,
+    "main": 1,
+    "section": 5,
+    "nav": 2,
+    "header": 0,
+    "footer": 1,
+    "aside": 1,
+    "figure": 0
+  },
+  "semantic_tag_count": 10,
+  "open_graph": {
+    "og:image": "https://www.apple.com/ac/structured-data/images/open_graph_logo.png?202604211141",
+    "og:title": "Apple",
+    "og:description": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+    "og:url": "https://www.apple.com/",
+    "og:locale": "en_US",
+    "og:site_name": "Apple",
+    "og:type": "website"
+  },
+  "canonical": "https://www.apple.com/",
+  "robots_meta": "",
+  "heading_outline": [
+    {
+      "level": "h1",
+      "text": "Apple"
+    },
+    {
+      "level": "h2",
+      "text": "iPhone 17"
+    },
+    {
+      "level": "h2",
+      "text": "iPhone 17 Pro"
+    },
+    {
+      "level": "h2",
+      "text": "MacBook Air"
+    },
+    {
+      "level": "h3",
+      "text": "iPad Air"
+    },
+    {
+      "level": "h3",
+      "text": "AirPods Pro 3"
+    },
+    {
+      "level": "h3",
+      "text": "MacBook Pro"
+    },
+    {
+      "level": "h3",
+      "text": "Apple Watch Series 11"
+    },
+    {
+      "level": "h3",
+      "text": "Apple Trade In"
+    },
+    {
+      "level": "h3",
+      "text": "Apple Card"
+    },
+    {
+      "level": "h2",
+      "text": "Endless entertainment."
+    },
+    {
+      "level": "h2",
+      "text": "Apple Footer"
+    },
+    {
+      "level": "h3",
+      "text": "Shop and LearnShop and Learn"
+    },
+    {
+      "level": "h3",
+      "text": "Apple WalletApple Wallet"
+    },
+    {
+      "level": "h3",
+      "text": "AccountAccount"
+    },
+    {
+      "level": "h3",
+      "text": "EntertainmentEntertainment"
+    },
+    {
+      "level": "h3",
+      "text": "Apple StoreApple Store"
+    },
+    {
+      "level": "h3",
+      "text": "For BusinessFor Business"
+    },
+    {
+      "level": "h3",
+      "text": "For EducationFor Education"
+    },
+    {
+      "level": "h3",
+      "text": "For HealthcareFor Healthcare"
+    },
+    {
+      "level": "h3",
+      "text": "For GovernmentFor Government"
+    },
+    {
+      "level": "h3",
+      "text": "Apple ValuesApple Values"
+    },
+    {
+      "level": "h3",
+      "text": "About AppleAbout Apple"
+    }
+  ],
+  "heading_count": 23,
+  "image_total": 97,
+  "image_with_alt": 17,
+  "internal_link_count": 92,
+  "external_link_count": 27,
+  "geo_score": 76,
+  "geo_checks": [
+    "title 存在但长度需优化",
+    "有 3 个 JSON-LD 块",
+    "语义化 HTML 使用充分",
+    "有且仅有一个 H1",
+    "有 7 个 OG 标签",
+    "仅 17/97 图片有 alt",
+    "有 canonical 标签"
+  ]
+}
